@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-stopped_at: Completed 02-02-PLAN.md — XGBoost multi-quantile and LightGBM training modules with MLflow 3.x logging
-last_updated: "2026-03-17T13:35:33.200Z"
+stopped_at: Completed 02-03-PLAN.md -- model selection, MLflow registration, SHAP computation
+last_updated: "2026-03-17T13:43:44.381Z"
 last_activity: 2026-03-17 — Roadmap created; 25 v1 requirements mapped across 4 phases
 progress:
   total_phases: 4
-  completed_phases: 1
+  completed_phases: 2
   total_plans: 6
-  completed_plans: 5
+  completed_plans: 6
   percent: 33
 ---
 
@@ -55,6 +55,7 @@ Progress: [███░░░░░░░] 33%
 | Phase 01-foundation P03 | 8 | 2 tasks | 10 files |
 | Phase 02-model-training P01 | 4 | 2 tasks | 8 files |
 | Phase 02-model-training P02 | 3 | 1 tasks | 3 files |
+| Phase 02-model-training P03 | 5 | 2 tasks | 5 files |
 
 ## Accumulated Context
 
@@ -80,6 +81,8 @@ Recent decisions affecting current work:
 - [Phase 02-model-training]: clamp_quantiles returns a COPY to guard against in-place mutation of original predictions
 - [Phase 02-model-training]: XGBoost uses single-pass quantile_alpha array (not three separate models) — native multi-quantile avoids quantile crossing inconsistencies between models
 - [Phase 02-model-training]: clamp_quantiles applied inside train_xgboost (not just in tests) — defensive post-processing for all callers
+- [Phase 02-model-training]: LightGBM wins model selection (MAPE 3.5640 vs XGBoost 3.5763) -- registered as champion v1 via MLflow alias API
+- [Phase 02-model-training]: SHAP computed on bare LightGBM p50 model (not Pipeline); top feature is log_avg_product_price (0.358)
 
 ### Pending Todos
 
@@ -92,6 +95,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-17T13:35:33.198Z
-Stopped at: Completed 02-02-PLAN.md — XGBoost multi-quantile and LightGBM training modules with MLflow 3.x logging
+Last session: 2026-03-17T13:43:44.379Z
+Stopped at: Completed 02-03-PLAN.md -- model selection, MLflow registration, SHAP computation
 Resume file: None
