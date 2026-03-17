@@ -1,0 +1,29 @@
+{
+  "winner": "lightgbm",
+  "winner_version": 1,
+  "winner_run_id": "9127aafb80d64c79a18d3dd60c96548c",
+  "cutoff_date": "2214-03-23",
+  "train_size": 70207,
+  "test_size": 17552,
+  "xgboost": {
+    "mape": 3.576308,
+    "coverage_p10_p90": 0.789938,
+    "pinball_p10": 20146.059354,
+    "pinball_p50": 56535.725176,
+    "pinball_p90": 20238.306634
+  },
+  "lightgbm": {
+    "mape": 3.56401,
+    "coverage_p10_p90": 0.782133,
+    "pinball_p10": 20207.945355,
+    "pinball_p50": 56538.703995,
+    "pinball_p90": 20322.51773
+  },
+  "shap_top_features": [
+    "log_avg_product_price",
+    "niche_encoded",
+    "engagement_rate_normalized",
+    "seasonality_index",
+    "log_subscriber_count"
+  ]
+}
