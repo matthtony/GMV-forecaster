@@ -72,39 +72,39 @@
 
 Which phases cover which requirements. Updated during roadmap creation.
 
-| Requirement | Phase | Status |
-|-------------|-------|--------|
-| DATA-01 | Phase 1 | Pending |
-| DATA-02 | Phase 1 | Pending |
-| DATA-03 | Phase 1 | Pending |
-| DATA-04 | Phase 1 | Pending |
-| DATA-05 | Phase 1 | Pending |
-| MODEL-01 | Phase 1 | Pending |
-| MODEL-02 | Phase 1 | Pending |
-| MODEL-03 | Phase 2 | Pending |
-| MODEL-04 | Phase 2 | Pending |
-| MODEL-05 | Phase 2 | Pending |
-| MODEL-06 | Phase 2 | Pending |
-| MODEL-07 | Phase 2 | Pending |
-| API-01 | Phase 3 | Pending |
-| API-02 | Phase 3 | Pending |
-| API-03 | Phase 3 | Pending |
-| API-04 | Phase 3 | Pending |
-| API-05 | Phase 3 | Pending |
-| DATA-06 | Phase 4 | Pending |
-| DATA-07 | Phase 4 | Pending |
-| UI-01 | Phase 3 | Pending |
-| UI-02 | Phase 4 | Pending |
-| UI-03 | Phase 3 | Pending |
-| UI-04 | Phase 3 | Pending |
-| UI-05 | Phase 3 | Pending |
-| UI-06 | Phase 3 | Pending |
+| Requirement | Phase | Phase Name | Status |
+|-------------|-------|------------|--------|
+| DATA-01 | Phase 1 | Foundation | Pending |
+| DATA-02 | Phase 1 | Foundation | Pending |
+| DATA-03 | Phase 1 | Foundation | Pending |
+| DATA-04 | Phase 1 | Foundation | Pending |
+| DATA-05 | Phase 1 | Foundation | Pending |
+| MODEL-01 | Phase 1 | Foundation | Pending |
+| MODEL-02 | Phase 1 | Foundation | Pending |
+| MODEL-03 | Phase 2 | Model Training | Pending |
+| MODEL-04 | Phase 2 | Model Training | Pending |
+| MODEL-05 | Phase 2 | Model Training | Pending |
+| MODEL-06 | Phase 2 | Model Training | Pending |
+| MODEL-07 | Phase 2 | Model Training | Pending |
+| API-01 | Phase 3 | Demo Interface | Pending |
+| API-02 | Phase 3 | Demo Interface | Pending |
+| API-03 | Phase 3 | Demo Interface | Pending |
+| API-04 | Phase 3 | Demo Interface | Pending |
+| API-05 | Phase 3 | Demo Interface | Pending |
+| UI-01 | Phase 3 | Demo Interface | Pending |
+| UI-03 | Phase 3 | Demo Interface | Pending |
+| UI-04 | Phase 3 | Demo Interface | Pending |
+| UI-05 | Phase 3 | Demo Interface | Pending |
+| UI-06 | Phase 3 | Demo Interface | Pending |
+| DATA-06 | Phase 4 | Live API Enrichment | Pending |
+| DATA-07 | Phase 4 | Live API Enrichment | Pending |
+| UI-02 | Phase 4 | Live API Enrichment | Pending |
 
 **Coverage:**
-- v1 requirements: 23 total
-- Mapped to phases: 23
+- v1 requirements: 25 total
+- Mapped to phases: 25
 - Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-03-17*
-*Last updated: 2026-03-17 after initial definition*
+*Last updated: 2026-03-17 after roadmap creation*
