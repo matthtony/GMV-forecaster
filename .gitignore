@@ -33,6 +33,10 @@ artifacts/*.db
 artifacts/mlflow_*
 
 # Data files
-data/*.csv
-data/*.zip
-data/*.json
+data/**/*.csv
+data/**/*.zip
+data/**/*.json
+
+# macOS
+.DS_Store
+**/.DS_Store
