@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-stopped_at: Completed 01-foundation-02-PLAN.md — shared feature engineering module
-last_updated: "2026-03-17T10:21:50.850Z"
+stopped_at: Completed 01-foundation-01-PLAN.md
+last_updated: "2026-03-17T10:23:18.591Z"
 last_activity: 2026-03-17 — Roadmap created; 25 v1 requirements mapped across 4 phases
 progress:
   total_phases: 4
   completed_phases: 0
   total_plans: 3
-  completed_plans: 1
+  completed_plans: 2
   percent: 33
 ---
 
@@ -51,6 +51,7 @@ Progress: [███░░░░░░░] 33%
 
 *Updated after each plan completion*
 | Phase 01-foundation P02 | 4 | 1 tasks | 5 files |
+| Phase 01-foundation P01 | 6 | 2 tasks | 14 files |
 
 ## Accumulated Context
 
@@ -65,6 +66,9 @@ Recent decisions affecting current work:
 - Roadmap: Phase 3 and original Phase 4 (Streamlit UI) merged under coarse granularity — API and UI ship together as one demo interface delivery
 - [Phase 01-foundation]: engineer_features() accepts niche_engagement_medians as a parameter — caller must serialize medians to artifacts/niche_medians.json for serving
 - [Phase 01-foundation]: Negative inputs clamped to 0 before np.log1p in engineer_features() — guards against malformed data producing NaN
+- [Phase 01-foundation]: Python 3.13 venv at project root (.venv); system Python 3.9 excluded by requires-python >=3.11
+- [Phase 01-foundation]: Alembic migration generated offline (no PostgreSQL): manual DDL in upgrade() matches ORM model definitions exactly
+- [Phase 01-foundation]: SQLite in-memory for schema unit tests; alembic upgrade head reserved for real PostgreSQL integration testing
 
 ### Pending Todos
 
@@ -77,6 +81,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-17T10:21:50.848Z
-Stopped at: Completed 01-foundation-02-PLAN.md — shared feature engineering module
+Last session: 2026-03-17T10:23:18.589Z
+Stopped at: Completed 01-foundation-01-PLAN.md
 Resume file: None
