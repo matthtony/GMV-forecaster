@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-stopped_at: Completed 01-foundation-01-PLAN.md
-last_updated: "2026-03-17T10:23:18.591Z"
+stopped_at: "Checkpoint: 01-03 Task 3 human-verify — awaiting PostgreSQL end-to-end verification"
+last_updated: "2026-03-17T10:35:37.221Z"
 last_activity: 2026-03-17 — Roadmap created; 25 v1 requirements mapped across 4 phases
 progress:
   total_phases: 4
-  completed_phases: 0
+  completed_phases: 1
   total_plans: 3
-  completed_plans: 2
+  completed_plans: 3
   percent: 33
 ---
 
@@ -52,6 +52,7 @@ Progress: [███░░░░░░░] 33%
 *Updated after each plan completion*
 | Phase 01-foundation P02 | 4 | 1 tasks | 5 files |
 | Phase 01-foundation P01 | 6 | 2 tasks | 14 files |
+| Phase 01-foundation P03 | 8 | 2 tasks | 10 files |
 
 ## Accumulated Context
 
@@ -69,6 +70,9 @@ Recent decisions affecting current work:
 - [Phase 01-foundation]: Python 3.13 venv at project root (.venv); system Python 3.9 excluded by requires-python >=3.11
 - [Phase 01-foundation]: Alembic migration generated offline (no PostgreSQL): manual DDL in upgrade() matches ORM model definitions exactly
 - [Phase 01-foundation]: SQLite in-memory for schema unit tests; alembic upgrade head reserved for real PostgreSQL integration testing
+- [Phase 01-foundation]: GMV proxy label is product_sales * CATEGORY_PRICE_DEFAULTS[niche], not affiliate commissions (DATA-05 explicit)
+- [Phase 01-foundation]: Creator rows in Kaggle ingestion are synthetic (platform=kaggle_static) — ROI dataset has no real creator identities; subscriber_count=None (Pitfall 5)
+- [Phase 01-foundation]: rebuild_features.py uses if_exists=replace on feature_vectors — safe idempotent re-run; feature vectors are always derivable from raw tables
 
 ### Pending Todos
 
@@ -81,6 +85,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-17T10:23:18.589Z
-Stopped at: Completed 01-foundation-01-PLAN.md
+Last session: 2026-03-17T10:35:37.219Z
+Stopped at: Checkpoint: 01-03 Task 3 human-verify — awaiting PostgreSQL end-to-end verification
 Resume file: None

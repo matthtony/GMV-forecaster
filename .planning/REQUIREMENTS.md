@@ -10,8 +10,8 @@
 - [x] **DATA-01**: System stores creator profiles (follower count, engagement rate, posting frequency, niche, avg product price, audience demographics) in PostgreSQL
 - [x] **DATA-02**: System stores campaign history (creator, GMV proxy label, feature snapshot, date) in PostgreSQL
 - [x] **DATA-03**: Database schema is version-controlled via Alembic migrations
-- [ ] **DATA-04**: Static Kaggle/Amazon influencer datasets are ingested into PostgreSQL as training data
-- [ ] **DATA-05**: GMV proxy label is constructed from campaign-level Kaggle data (not Amazon affiliate commissions)
+- [x] **DATA-04**: Static Kaggle/Amazon influencer datasets are ingested into PostgreSQL as training data
+- [x] **DATA-05**: GMV proxy label is constructed from campaign-level Kaggle data (not Amazon affiliate commissions)
 - [ ] **DATA-06**: System can fetch live creator metrics from YouTube Data API v3 (channels.list + playlistItems.list) given a YouTube handle
 - [ ] **DATA-07**: YouTube API responses are cached in PostgreSQL to avoid quota exhaustion during demo
 
