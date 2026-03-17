@@ -19,8 +19,8 @@
 
 - [x] **MODEL-01**: Feature engineering logic lives in a single shared module (src/features/engineer.py) used by both training and serving
 - [x] **MODEL-02**: Features include: follower count, engagement rate (normalized within niche), posting frequency, niche category, avg product price, seasonality index, past GMV proxy history
-- [ ] **MODEL-03**: XGBoost model is trained with native quantile objective to produce p10/p50/p90 outputs in a single pass
-- [ ] **MODEL-04**: LightGBM model is trained as a comparison candidate with quantile objective
+- [x] **MODEL-03**: XGBoost model is trained with native quantile objective to produce p10/p50/p90 outputs in a single pass
+- [x] **MODEL-04**: LightGBM model is trained as a comparison candidate with quantile objective
 - [x] **MODEL-05**: Winning model is selected by MAPE on temporal hold-out split (train before month N, test after)
 - [ ] **MODEL-06**: Training experiments are logged to MLflow (params, metrics, artifacts); winning model is registered to MLflow Model Registry with champion alias
 - [x] **MODEL-07**: Hold-out MAPE and empirical coverage rate (pinball loss) are documented as model performance metrics
