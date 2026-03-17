@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: planning
-stopped_at: Completed 01-03-PLAN.md — Phase 1 Foundation fully complete, ready for Phase 2
-last_updated: "2026-03-17T11:04:36.453Z"
+stopped_at: Completed 02-01-PLAN.md — Phase 2 training infrastructure ready (loader, split, evaluate)
+last_updated: "2026-03-17T13:30:05.470Z"
 last_activity: 2026-03-17 — Roadmap created; 25 v1 requirements mapped across 4 phases
 progress:
   total_phases: 4
   completed_phases: 1
-  total_plans: 3
-  completed_plans: 3
+  total_plans: 6
+  completed_plans: 4
   percent: 33
 ---
 
@@ -53,6 +53,7 @@ Progress: [███░░░░░░░] 33%
 | Phase 01-foundation P02 | 4 | 1 tasks | 5 files |
 | Phase 01-foundation P01 | 6 | 2 tasks | 14 files |
 | Phase 01-foundation P03 | 8 | 2 tasks | 10 files |
+| Phase 02-model-training P01 | 4 | 2 tasks | 8 files |
 
 ## Accumulated Context
 
@@ -73,6 +74,9 @@ Recent decisions affecting current work:
 - [Phase 01-foundation]: GMV proxy label is product_sales * CATEGORY_PRICE_DEFAULTS[niche], not affiliate commissions (DATA-05 explicit)
 - [Phase 01-foundation]: Creator rows in Kaggle ingestion are synthetic (platform=kaggle_static) — ROI dataset has no real creator identities; subscriber_count=None (Pitfall 5)
 - [Phase 01-foundation]: rebuild_features.py uses if_exists=replace on feature_vectors — safe idempotent re-run; feature vectors are always derivable from raw tables
+- [Phase 02-model-training]: MAPE computed on np.expm1 dollar values, not log-scale — guards against compressed log-scale errors misrepresenting actual GMV accuracy
+- [Phase 02-model-training]: temporal_split asserts df['campaign_start'].is_monotonic_increasing for defense-in-depth against callers bypassing the loader
+- [Phase 02-model-training]: clamp_quantiles returns a COPY to guard against in-place mutation of original predictions
 
 ### Pending Todos
 
@@ -85,6 +89,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-17T11:00:00.000Z
-Stopped at: Completed 01-03-PLAN.md — Phase 1 Foundation fully complete, ready for Phase 2
+Last session: 2026-03-17T13:30:05.468Z
+Stopped at: Completed 02-01-PLAN.md — Phase 2 training infrastructure ready (loader, split, evaluate)
 Resume file: None
