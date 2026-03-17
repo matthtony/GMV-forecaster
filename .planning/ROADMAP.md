@@ -30,20 +30,24 @@ Decimal phases appear between their surrounding integers in numeric order.
   4. Feature vectors table is populated from the ingested static dataset and is ready to pass directly to model training
 **Plans**: 3 plans
 Plans:
-- [ ] 01-01-PLAN.md — Project setup, PostgreSQL schema, and Alembic migrations
-- [ ] 01-02-PLAN.md — Shared feature engineering module with unit tests
-- [ ] 01-03-PLAN.md — Kaggle dataset ingestion, GMV proxy label, and feature vector population
+- [x] 01-01-PLAN.md — Project setup, PostgreSQL schema, and Alembic migrations
+- [x] 01-02-PLAN.md — Shared feature engineering module with unit tests
+- [x] 01-03-PLAN.md — Kaggle dataset ingestion, GMV proxy label, and feature vector population
 
 ### Phase 2: Model Training
-**Goal**: A winning quantile regression model is trained, evaluated, and registered to MLflow as "Production" — ready to be loaded by the serving layer
+**Goal**: A winning quantile regression model is trained, evaluated, and registered to MLflow as champion — ready to be loaded by the serving layer
 **Depends on**: Phase 1
 **Requirements**: MODEL-03, MODEL-04, MODEL-05, MODEL-06, MODEL-07
 **Success Criteria** (what must be TRUE):
   1. XGBoost model trained with `reg:quantileerror` objective produces p10/p50/p90 outputs in a single pass and satisfies `p10 <= p50 <= p90` for every prediction in the hold-out set
   2. LightGBM comparison candidate is trained with quantile objective and its MAPE on the temporal hold-out split is recorded alongside XGBoost MAPE
-  3. Winning model (lower hold-out MAPE) is registered to MLflow Model Registry as "Production" with params, metrics, and artifacts logged
+  3. Winning model (lower hold-out MAPE) is registered to MLflow Model Registry with "champion" alias, with params, metrics, and artifacts logged
   4. Hold-out MAPE and empirical coverage rate (pinball loss) are documented and retrievable from MLflow
-**Plans**: TBD
+**Plans**: 3 plans
+Plans:
+- [ ] 02-01-PLAN.md — Training data pipeline (loader, temporal split, evaluation module) and unit tests
+- [ ] 02-02-PLAN.md — XGBoost multi-quantile and LightGBM comparison model training
+- [ ] 02-03-PLAN.md — Model selection, MLflow registration, SHAP importance, and end-to-end training script
 
 ### Phase 3: Demo Interface
 **Goal**: A fully working end-to-end demo exists — a user can enter creator metrics manually and receive a p10/p50/p90 GMV forecast with SHAP explanation, without any external API dependency
@@ -74,6 +78,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 3/3 | Complete    | 2026-03-17 |
-| 2. Model Training | 0/TBD | Not started | - |
+| 2. Model Training | 0/3 | Planning complete | - |
 | 3. Demo Interface | 0/TBD | Not started | - |
 | 4. Live API Enrichment | 0/TBD | Not started | - |
