@@ -38,13 +38,12 @@ created: 2026-03-17
 
 | Task ID | Plan | Wave | Requirement | Test Type | Automated Command | Status |
 |---------|------|------|-------------|-----------|-------------------|--------|
-| data-split | 02-01 | 1 | MODEL-05 | unit | `pytest tests/unit/test_data_split.py -q` | ⬜ pending |
-| xgboost-train | 02-01 | 1 | MODEL-03 | script | `python scripts/train_xgboost.py --dry-run && pytest tests/unit/test_quantile_outputs.py -q` | ⬜ pending |
-| lgbm-train | 02-01 | 1 | MODEL-04 | script | `python scripts/train_lgbm.py --dry-run` | ⬜ pending |
-| model-eval | 02-02 | 2 | MODEL-05, MODEL-07 | unit | `pytest tests/unit/test_evaluation.py -q` | ⬜ pending |
-| mlflow-register | 02-02 | 2 | MODEL-06 | unit | `pytest tests/unit/test_mlflow_registry.py -q` | ⬜ pending |
+| data-split | 02-01 | 1 | MODEL-05 | unit | `pytest tests/unit/test_data_split.py -q` | pending |
+| evaluation-module | 02-01 | 1 | MODEL-05, MODEL-07 | unit | `pytest tests/unit/test_evaluation.py -q` | pending |
+| quantile-outputs | 02-02 | 2 | MODEL-03, MODEL-04 | unit | `pytest tests/unit/test_quantile_outputs.py -q` | pending |
+| mlflow-register | 02-03 | 3 | MODEL-06 | unit | `pytest tests/unit/test_mlflow_registry.py -q` | pending |
 
-*Status: ⬜ pending · ✅ green · ❌ red · ⚠️ flaky*
+*Status: pending / green / red / flaky*
 
 ---
 
