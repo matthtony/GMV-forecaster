@@ -8,7 +8,7 @@ from sqlalchemy.orm import sessionmaker, DeclarativeBase
 
 DATABASE_URL = os.environ.get(
     "DATABASE_URL",
-    "postgresql://postgres:postgres@localhost:5432/gmv_forecaster"
+    "postgresql://matthewanthony@localhost:5432/gmv_forecaster"
 )
 
 engine = create_engine(DATABASE_URL, echo=False)
