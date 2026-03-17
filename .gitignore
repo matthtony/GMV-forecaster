@@ -28,7 +28,9 @@ htmlcov/
 
 # MLflow artifacts
 mlruns/
-artifacts/
+# Track artifacts directory but ignore generated files (mlflow runs, large binaries)
+artifacts/*.db
+artifacts/mlflow_*
 
 # Data files
 data/*.csv
