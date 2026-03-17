@@ -28,7 +28,11 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. Kaggle/Amazon influencer datasets are ingested into PostgreSQL with a constructed GMV proxy label derived from campaign-level data, not affiliate commissions
   3. `src/features/engineer.py` produces a complete feature vector (follower count, engagement rate normalized within niche, posting frequency, niche category, avg product price, seasonality index, past GMV proxy) from a creator profile row and a training script can import it without error
   4. Feature vectors table is populated from the ingested static dataset and is ready to pass directly to model training
-**Plans**: TBD
+**Plans**: 3 plans
+Plans:
+- [ ] 01-01-PLAN.md — Project setup, PostgreSQL schema, and Alembic migrations
+- [ ] 01-02-PLAN.md — Shared feature engineering module with unit tests
+- [ ] 01-03-PLAN.md — Kaggle dataset ingestion, GMV proxy label, and feature vector population
 
 ### Phase 2: Model Training
 **Goal**: A winning quantile regression model is trained, evaluated, and registered to MLflow as "Production" — ready to be loaded by the serving layer
@@ -69,7 +73,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/TBD | Not started | - |
+| 1. Foundation | 0/3 | Planning complete | - |
 | 2. Model Training | 0/TBD | Not started | - |
 | 3. Demo Interface | 0/TBD | Not started | - |
 | 4. Live API Enrichment | 0/TBD | Not started | - |
